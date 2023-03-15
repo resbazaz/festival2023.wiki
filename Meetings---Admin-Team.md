@@ -53,7 +53,6 @@ The admin sub-committee met today and we were looking at your draft through the 
 
 In other words, let's (1) try to revise the schedule according to each site's needs and (2) gather feedback from the whole steering committee on the revised schedule by Thursday March 23rd.
 ```
-    
 
 ### Action items
 
@@ -62,6 +61,12 @@ In other words, let's (1) try to revise the schedule according to each site's ne
 - [ ] opts-committee should Slack draft schedule to #steering-committee
     - [ ] Include timeline for commentary
 - [ ] ...
+
+### Issues created
+
+- [Ask Rebecca to join Operations Team, ideally Admin and Marketing Teams as well #17](https://github.com/resbazaz/festival2023/issues/17)
+- [Ask Emma to join Operations Team, ideally Admin and Marketing Teams as well #18](https://github.com/resbazaz/festival2023/issues/18)
+- [Send draft schedule to Steering Committee #19](https://github.com/resbazaz/festival2023/issues/19)
 
 ## 2023-03-09
 
