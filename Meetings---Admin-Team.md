@@ -5,6 +5,8 @@
 - **HackMD:** <https://hackmd.io/@julianp-codecove/SyM2Joygh> - For active, collaborative editing. Move content to Wiki at the end of every meeting.
 ::: 
 
+---
+
 ## 2023-03-15
 
 Roll call: Heidi, Val, Julian
@@ -67,6 +69,12 @@ In other words, let's (1) try to revise the schedule according to each site's ne
 - [Ask Rebecca to join Operations Team, ideally Admin and Marketing Teams as well #17](https://github.com/resbazaz/festival2023/issues/17)
 - [Ask Emma to join Operations Team, ideally Admin and Marketing Teams as well #18](https://github.com/resbazaz/festival2023/issues/18)
 - [Send draft schedule to Steering Committee #19](https://github.com/resbazaz/festival2023/issues/19)
+
+### Next meeting
+
+Wednesday, 22nd either at Coffee & Code or after 3pm (in the library)
+
+---
 
 ## 2023-03-09
 
