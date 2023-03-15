@@ -1,9 +1,9 @@
 # :pencil: Admin Team : Meeting notes
 
-:::info
-**HackMD:** For active editing
-**Wiki:** Document of record
-:::
+:::info  
+- **Wiki:** <https://github.com/resbazaz/festival2023/wiki/Meetings-Admin-Team/> - Serves as document of record
+- **HackMD:** <https://hackmd.io/@julianp-codecove/SyM2Joygh> - For active, collaborative editing. Move content to Wiki at the end of every meeting.
+::: 
 
 ## 2023-03-15
 
