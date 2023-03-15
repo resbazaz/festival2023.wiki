@@ -1,0 +1,106 @@
+# :pencil: Admin Team : Meeting notes
+
+:::info
+**HackMD:** For active editing
+**Wiki:** Document of record
+:::
+
+## 2023-03-15
+
+Roll call: Heidi, Val, Julian
+
+### Cross-campus facilitation
+
+* Buddy system
+    * Emma & Jessica: connected Mar 13
+    * need to connect Rebecca & Alex (Mar 20)
+* Confirm
+    * rooms (NAU)
+    * social event (ASU & NAU)
+    * needs (NAU & ASU)
+
+### Data Management
+
+Centralized. OSF?
+
+### Reducing overhead communication
+
+* 2 meetings to event (might need more meetings right before?)
+
+**Idea:** Ask Emma & Rebecca to join Admin and Operations teams
+**Why:** Would reduce communication overhead, expedite decisions, facilitate cross-campus work. 
+
+
+### Documentation
+
+* draft registration email (coordinate with Greg)
+* draft reminder email (Data-Fest)
+    * maybe also start of resbaz mon 17
+
+### Administration
+
+* determine deadline for schedule 
+    * message ops team: 
+    
+```
+Hi! Thank you for drafting the schedule! 
+ 
+The admin sub-committee met today and we were looking at your draft through the lens of cross-campus facilitation and have a few questions.
+
+1. What is the plan for the three parallel rooms in a hybrid format? Currently, ASU has only one in-person room scheduled. How will ASU use this room in your draft? We want to ensure that instructors who plan to teach live can broadcast to the live meetings at each campus without any conflict
+
+2. We should finalize the schedule in our next Steering-committee meeting on March 23rd. It would be ideal to have a solution that works for all three sites and has received feedback from everyone by then.
+
+In other words, let's (1) try to revise the schedule according to each site's needs and (2) gather feedback from the whole steering committee on the revised schedule by Thursday March 23rd.
+```
+    
+
+### Action items
+
+- [x] Draft email to Operations Team about draft schedule access (Val)
+- [x] Message ops team re: draft schedule (Heidi)
+- [ ] opts-committee should Slack draft schedule to #steering-committee
+    - [ ] Include timeline for commentary
+- [ ] ...
+
+## 2023-03-09
+
+(Breakout room discussion at steering committee meeting)
+
+Roll call: Heidi, Julian, Val
+
+Reminder of responsibilities: Create documentation, Data Management, Cross-Campus facilitation
+
+Most urgent task on our plate: Cross-campus facilitation
+
+### Task: Data management and documentation: 
+
+Heidi's proposed file structure for festival organization: <https://github.com/resbazaz/organization/issues/1#event-8698237271>
+
+Notes that Val & Heidi made at yesterday's Coffee & Code:
+
+> * People presence
+>     * ResBaz organizer
+>     * Cross campus sub-committee member
+>     * Local data community (3)
+> * Add novelty
+>     * Happy hour
+>     * Coffee/donuts? 
+
+### Task: Cross-campus facilitation
+
+- How best can we help/empower Emma & Rebecca?
+- Buddy system?
+    - Idea: Pair two members of the steering committee with Emma and Rebecca
+- Reduce overhead of communication, how?
+    - Idea: Written updates from each sub-commitee before each festival steering committee meeting
+    - Idea: Each sub-committee needs a scribe to keep records and update a public project plan
+    - Idea: Separate Slack channel for each campus
+    - Idea: For each sub-committee - unless there is need for privacy, default to using threaded conversations in the #steering-committee channel
+    - Note: Decisions and vital information must be recorded outside of Slack to avoid retrograde amnesia
+
+### Action items for admin team
+
+- [x] Heidi: Create issue about central data management (OSF.io?)
+- [x] Heidi: Email Rebecca & Emma about how to communicate with them that's helpful
+- [x] Meet on Wednesday 3/15 to plan next steps
