@@ -3,6 +3,7 @@
 :::info  
 - **Wiki:** <https://github.com/resbazaz/festival2023/wiki/Meetings-Admin-Team/> - Serves as document of record
 - **HackMD:** <https://hackmd.io/@julianp-codecove/SyM2Joygh> - For active, collaborative editing. Move content to Wiki at the end of every meeting.
+- **Tasks:** Create documentation, Data management, Cross-Campus facilitation
 ::: 
 
 ---
