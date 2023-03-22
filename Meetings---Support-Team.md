@@ -31,7 +31,7 @@ Centralized. OSF?
 
 * 2 meetings to event (might need more meetings right before?)
 
-**Idea:** Ask Emma & Rebecca to join Admin and Operations teams
+**Idea:** Ask Emma & Rebecca to join Support and Operations teams
 **Why:** Would reduce communication overhead, expedite decisions, facilitate cross-campus work. 
 
 
@@ -68,8 +68,8 @@ In other words, let's (1) try to revise the schedule according to each site's ne
 
 ### Issues created
 
-- [Ask Rebecca to join Operations Team, ideally Admin and Marketing Teams as well #17](https://github.com/resbazaz/festival2023/issues/17)
-- [Ask Emma to join Operations Team, ideally Admin and Marketing Teams as well #18](https://github.com/resbazaz/festival2023/issues/18)
+- [Ask Rebecca to join Operations Team, ideally Support and Marketing Teams as well #17](https://github.com/resbazaz/festival2023/issues/17)
+- [Ask Emma to join Operations Team, ideally Support and Marketing Teams as well #18](https://github.com/resbazaz/festival2023/issues/18)
 - [Send draft schedule to Steering Committee #19](https://github.com/resbazaz/festival2023/issues/19)
 
 ### Next meeting
