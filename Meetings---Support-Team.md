@@ -1,9 +1,10 @@
-# :pencil: Admin Team : Meeting notes
+# :pencil: Support Team : Meeting notes
 
 :::info  
-- **Wiki:** <https://github.com/resbazaz/festival2023/wiki/Meetings-Admin-Team/> - Serves as document of record
+- **Wiki:** <https://github.com/resbazaz/festival2023/wiki/Meetings-Support-Team/> - Serves as document of record
 - **HackMD:** <https://hackmd.io/@julianp-codecove/SyM2Joygh> - For active, collaborative editing. Move content to Wiki at the end of every meeting.
 - **Tasks:** Create documentation, Data management, Cross-Campus facilitation
+- **Note:** This used to be called 'Admin Team', but changed to 'Support Team' to clarify our facilitation role.
 ::: 
 
 ---
