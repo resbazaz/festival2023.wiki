@@ -9,6 +9,67 @@
 
 ---
 
+## 2023-03-22
+
+Roll call: Val, Heidi, Julian
+
+### Desired outcomes for this meeting
+
+- Agenda items for next steering meeting from our team
+
+### Team Mission (DRAFT)
+
+- Growing the organic infrastructure to:
+    - Reduce friction
+    - Preventing bottlenecks
+    - Leads to a great, fun festival
+    - Doesn't overload organizers
+    - Captures learning to improve the next festival
+
+### Proposal: Rename 'Administration' team
+
+- 'Support'
+- 'Facilitation'
+- ???
+
+### Capturing data and metadata related to current & past festivals
+
+- Format of festival
+- Number of attendees
+- Demographics of attendees
+- Topics
+- Organizers
+- Budget
+- Sponsors
+- ... ???
+
+### Questions to ask in next festival steering committee meeting
+
+- [ ] Emotional support at beginning & end of festival planning meetings
+    - Sharing fears & successes
+    - Jeff?
+    - Reconnect after break-out rooms to quickly report back
+- [ ] Assign HackMD creator
+- [ ] Assign Zoom creator
+- [ ] What's the minimum required involvement from ASU & NAU to lower stress & burden?
+    - Facilitate speakers
+    - Start the Zoom
+    - Unlock the room
+    - ResBaz daily intro 
+- How much can we (steering committee as a whole) lead, centrally, but in a way that's still distributed, transparent and collaborative?
+- [ ] Candidates for host (Maybe 5-6? Two for each day? One for each room?)
+    - Jeff
+    - Adriana
+    - Jessime
+    - Tyson
+    - Heidi
+    - Somebody from NAU
+    - Somebody from ASU
+- [ ] Parallel/overlapping events like CCT Datascience drop-in, Coffee & Code, Hacky Hour, etc.
+    - Idea: Talk to event organizers directly about harmonizing
+
+---
+
 ## 2023-03-15
 
 Roll call: Heidi, Val, Julian
