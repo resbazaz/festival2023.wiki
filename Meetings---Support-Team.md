@@ -9,6 +9,99 @@
 
 ---
 
+## 2023-03-29
+
+Roll call: @hidyverse, @julianpistorius, @val-pf
+
+### Desired, concrete outcomes for this meeting
+
+- [x] Agenda items for next steering committee meeting
+
+### Agenda
+
+- Review notes from last meeting
+    - Anything to talk about in this meeting
+- HackMDs
+    - What's the plan?
+    - Heidi was going to tackle them, just needs confirmation
+        - [onboarding communications](https://docs.google.com/document/d/1h7cI751ZtOt2Pt93R9DYT0gjIFrqLZRMhXfdNw9rbys/edit?pli=1#heading=h.x7pcozc72zd)
+- Helpers need to be addressed immediately
+    - What's the plan?
+- Handbook
+    - Idea: How to encourage future subcommittees to communicate in the open?
+
+### Support Team agenda items for larger meeting on 3/30 (DRAFT)
+
+- Start with temperature-check via Zoom emoji-reaction - How do you feel about the upcoming conference?
+    - :heavy_check_mark: Green check for positive, on-track
+    - :x: Red X for negative, not working
+    - :coffee: Coffee for apathy
+- Share your feelings re: sub-committees for organizing
+    - :heavy_check_mark: Green check for positive
+    - :x: Red X for negative, not working
+    - :coffee: Coffee for apathy
+    - :hand: Raise hand to share immediate comment 
+- Do people have enough information to do what they're supposed to do?
+    - :heavy_check_mark: Green check for positive, on-track
+    - :x: Red X for negative, no
+    - :coffee: Coffee for apathy
+    - :hand: Raise hand to share immediate comment 
+- Sub-commitee: :mega: **Marketing**
+    - website update (develop a list)
+    - socials (what is the strategy & materials?)
+    - [NAU-specific website](https://github.com/resbazaz/festival2023/issues/16)
+        - @val-pf has ideas
+    - Paid advertising?
+    - Weekly emails (to registered attendees, helpers, and speakers)
+    - Blog posts
+    - Reach out to partners and influencers (also at NAU and ASU, focusing on local/Arizona folks)
+        - CyVerse
+        - iSchool
+        - BIO5
+        - WiDS
+        - NAU social media
+        - ASU social media
+        - Jason Williams
+        - Carpentries/Library'
+        - CCS
+        - 'Tech Hubs'
+        - ...
+- Sub-committee: :construction: **Operations**
+    - invitation distribution
+        - listservs
+        - previous attendees
+        - respondents to planning survey
+    - helpers
+        - consider the feedback from survey (helpers Y/N; specific helpers listed)
+    - zoom
+- Sub-committee: :pencil2: **Support**
+    - HackMD
+    - onboarding
+    - propose Hallway monitor
+        - [ ] Create a whenisgood 
+    - GitHub project for organizing
+        - Please use
+        - <https://github.com/orgs/resbazaz/projects/7>
+        - Julian to demo
+        - Ask Julian for help
+- Snacks/Coffee @ conference
+    - [ ] Email ICDI 
+- OpenCollective
+    - <https://opencollective.com/>
+    - Going to start process before festival
+    - Can use funds for paid advertising, whatever
+- Finish with temperature-check via Zoom emoji-reaction
+    - Share your feelings re: the upcoming conference
+        - :heavy_check_mark: Green check for positive, on-track
+        - :x: Red X for negative, noticing hurdles
+        - :coffee: Coffee for apathy
+    - Share your feelings about effectiveness of this meeting
+        - :heavy_check_mark: Green check for positive, very useful
+        - :x: Red X for negative, not as useful as it could be
+        - :coffee: Coffee for apathy
+
+---
+
 ## 2023-03-22
 
 Roll call: Val, Heidi, Julian
